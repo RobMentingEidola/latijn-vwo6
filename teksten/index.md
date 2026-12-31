@@ -56,7 +56,7 @@ Kies direct een caput en ga aan de slag.
 	<li class="text-resources"><a href="in-catilinam1-caput-27.html" target="_blank" rel="noopener noreferrer">Caput 27</a> <a class="video-link" href="https://youtu.be/5EsqxTrt5nQ" target="_blank" rel="noopener noreferrer">Video</a></li>
 	<li class="text-resources"><a href="in-catilinam1-caput-27b.html" target="_blank" rel="noopener noreferrer">Caput 27b</a> <a class="video-link" href="https://youtu.be/y3bKd9hdddk" target="_blank" rel="noopener noreferrer">Video</a></li>
 	<li class="text-resources"><a href="in-catilinam1-caput-28.html" target="_blank" rel="noopener noreferrer">Caput 28</a> <a class="video-link" href="https://youtu.be/uFdUkaiIjqc" target="_blank" rel="noopener noreferrer">Video</a></li>
-	<li><a href="in-catilinam1-caput-29.html" target="_blank" rel="noopener noreferrer">Caput 29</a></li>
+	<li class="text-resources"><a href="in-catilinam1-caput-29.html" target="_blank" rel="noopener noreferrer">Caput 29</a> <a class="video-link" href="https://youtu.be/Y4ypt7_nZQQ" target="_blank" rel="noopener noreferrer">Video</a></li>
 </ul>
 
 ## In Pisonem
